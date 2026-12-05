@@ -1,0 +1,16 @@
+{
+  "name": "l1nh-sing/x402-php",
+  "description": "x402 seller-side payment middleware for PHP: 402 responses, PAYMENT-REQUIRED/PAYMENT-SIGNATURE/PAYMENT-RESPONSE headers, facilitator verify & settle.",
+  "type": "library",
+  "license": "MIT",
+  "keywords": ["x402", "payment", "402", "http", "usdc", "micropayment", "ai-agents"],
+  "require": {
+    "php": ">=7.4",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "classmap": ["src/"]
+  },
+  "minimum-stability": "stable"
+}
